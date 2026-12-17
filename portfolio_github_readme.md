@@ -14,7 +14,7 @@ Główne pytania biznesowe, na które odpowiada analiza:
 * **Kontrola wersji:** GitHub
 
 ## 3. Etap 1: Audyt danych i wyzwania jakościowe (Data Quality)
-Przed przystąpieniem do właściwej analizy przeprowadzono audyt 7 kluczowych tabel (`Orders`, `Order_Items`, `Order_Reviews`, `Products`, `Translation`, `Customers`, `Order_Payments`). Skrypt znajduje się w pliku `audyt_i_czyszczenie_danych_bigquery_sql`.
+Przed przystąpieniem do właściwej analizy przeprowadzono audyt 7 kluczowych tabel (`Orders`, `Order_Items`, `Order_Reviews`, `Products`, `Translation`, `Customers`, `Order_Payments`). Skrypt znajduje się w pliku `audyt_i_czyszczenie_danych_bigquery_sql.sql`.
 
 W tabeli Products (32 951 produktów) zidentyfikowano 610 produktów bez kategorii (NULL) oraz 13 bez angielskiego tłumaczenia — w analizie zostaną obsłużone funkcją COALESCE.
 
